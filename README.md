@@ -5,6 +5,7 @@ Practice files for "Automate your work with Claude and OpenCode". All names, job
 | Folder | What is inside |
 |---|---|
 | Next-Level-Automation-Handbook.pdf | The full handbook: steps, prompts and safety rules |
+| Next-Level-Automation-Slides.pdf | The session slides. Cards that appear on click are shown step by step |
 | PROMPTS.txt | Every message we send in the session, by slide number |
 | 1-claude | job-application-kit.zip (upload it as a skill), facts.md, job-post.md and prompts to paste |
 | 2-opencode/job-hunt | The same job pack, ready to run in OpenCode |

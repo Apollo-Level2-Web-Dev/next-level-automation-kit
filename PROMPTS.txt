@@ -56,6 +56,9 @@ Make this a tracker for my job applications.
 ===== Slide 55 - OpenCode, folder 2-opencode/job-hunt =====
 Use the job-application-kit skill. My facts are in facts.md and the job is in job-post.md. Save my application as application.md
 
+===== Slide 55 (2) - OpenCode Browse, practice page open (open-page.bat) =====
+Open http://localhost:8000 in my browser. Read the job page. Fill the form using only facts.md. Stop before the submit button.
+
 ===== Slide 59 (1) - Plan agent, folder 2-opencode/job-tracker =====
 Read SPEC.md. Do not write code. List anything unclear, then give me a build plan in small steps, one feature per step.
 

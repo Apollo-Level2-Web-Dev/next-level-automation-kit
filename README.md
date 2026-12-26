@@ -13,6 +13,12 @@ Practice files for "Automate your work with Claude and OpenCode". All names, job
 | 3-dummy-job-page | A practice job page for browser automation. Run open-page.bat, or open index.html. Nothing is sent anywhere |
 | 4-example-results | What we got in our own test runs with a free OpenCode model. Yours will differ |
 
+Get the files
+```
+git clone https://github.com/Apollo-Level2-Web-Dev/next-level-automation-kit.git
+```
+No Git? Press the green Code button, choose Download ZIP and extract it.
+
 Start here
 1. Replace the facts in facts.md with your own true facts.
 2. Upload job-application-kit.zip to Claude, or copy the folder job-application-kit into .claude/skills in your project for OpenCode.
